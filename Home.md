@@ -16,3 +16,4 @@ conos pueden ser rotados para evitar la oclusión, o bien, estos pueden
 ser ocultados junto con todos sus descendientes.
 
 ##*Parámetros*##
+Los parámetros que se pueden modificar de la estructuran son las transparencia del cono, el tamaño de sus nodos, la altura del mismo cono así como su anchura para poder visualizar mejor su información, si fuere interactivo se podría hacer un acercamiento para mostrar sus datos internos, ya que si se representa un sistema sumamente complejo, una visualización general no da abasto para analizar detalladamente los datos, pero si se podrían observar con mayor facilidad las dependencias de los nodos y sus jerarquías.
